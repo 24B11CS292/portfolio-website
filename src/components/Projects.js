@@ -2,7 +2,7 @@ import React from "react";
 
 function Projects() {
   const projects = [
-    { name: "Portfolio Website", description: "Responsive React + Node.js portfolio", link: "https://github.com/mugada/portfolio" },
+    { name: "Portfolio Website", description: "Responsive React + Node.js portfolio", link: "https://github.com/24B11CS292/portfolio-website" },
     { name: "Expense Tracker", description: "Full-stack blog platform with CRUD", link: "https://github.com/meesalapravallika16/AMSD-Project" },
     { name: "Library Management System", description: "Java + SQL student record manager", link: "https://github.com/24B11CS292/LIbrary_Management_System" }
   ];
